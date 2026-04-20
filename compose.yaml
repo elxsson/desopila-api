@@ -1,0 +1,10 @@
+services:
+  postgres:
+    container_name: postgres_desopila
+    image: 'postgres:16'
+    environment:
+      - 'POSTGRES_DB=desopila'
+      - 'POSTGRES_PASSWORD=${DB_PASSWORD}'
+      - 'POSTGRES_USER=${DB_USER}'
+    ports:
+      - '5433:5432'
